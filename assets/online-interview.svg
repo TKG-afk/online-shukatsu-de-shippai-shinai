@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" role="img" aria-label="ノートPCにオンライン面接画面、カメラ、イヤホン、メモが並ぶイラスト">
+  <rect width="720" height="620" fill="#f8fbff"/>
+  <rect x="88" y="74" width="544" height="340" rx="24" fill="#0b2341"/>
+  <rect x="124" y="110" width="472" height="250" rx="14" fill="#e8f5ff"/>
+  <circle cx="260" cy="196" r="46" fill="#4aa3df"/>
+  <rect x="212" y="254" width="96" height="60" rx="30" fill="#11345f"/>
+  <rect x="354" y="150" width="174" height="34" rx="8" fill="#ffffff"/>
+  <rect x="354" y="210" width="204" height="24" rx="8" fill="#c8deef"/>
+  <rect x="354" y="252" width="168" height="24" rx="8" fill="#c8deef"/>
+  <path d="M72 430h576l52 92H20z" fill="#d7e7f2"/>
+  <rect x="274" y="454" width="172" height="30" rx="15" fill="#ffffff"/>
+  <rect x="90" y="520" width="540" height="28" rx="14" fill="#9db7ca"/>
+  <circle cx="596" cy="485" r="42" fill="#ffe066"/>
+  <rect x="562" y="477" width="68" height="18" rx="9" fill="#0b2341"/>
+  <path d="M135 478c0-28 20-48 48-48s48 20 48 48" fill="none" stroke="#11345f" stroke-width="16" stroke-linecap="round"/>
+  <rect x="124" y="474" width="28" height="54" rx="14" fill="#4aa3df"/>
+  <rect x="214" y="474" width="28" height="54" rx="14" fill="#4aa3df"/>
+</svg>

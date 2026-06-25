@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="360" viewBox="0 0 620 360" role="img" aria-label="逆光、生活感のある背景、低すぎるカメラ位置のNG例">
+  <rect width="620" height="360" fill="#fff1ef"/>
+  <rect x="74" y="42" width="472" height="276" rx="20" fill="#ffffff" stroke="#d93025" stroke-width="8"/>
+  <rect x="110" y="78" width="400" height="204" rx="12" fill="#dee5ec"/>
+  <rect x="128" y="94" width="54" height="88" rx="8" fill="#9db7ca"/>
+  <rect x="442" y="98" width="42" height="142" rx="8" fill="#9db7ca"/>
+  <circle cx="310" cy="190" r="38" fill="#7a8491"/>
+  <rect x="248" y="240" width="124" height="40" rx="20" fill="#11345f"/>
+  <path d="M92 70l456 230" stroke="#d93025" stroke-width="10" stroke-linecap="round"/>
+  <path d="M548 70L92 300" stroke="#d93025" stroke-width="10" stroke-linecap="round"/>
+</svg>

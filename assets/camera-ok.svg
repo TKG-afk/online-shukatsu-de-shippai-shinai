@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="360" viewBox="0 0 620 360" role="img" aria-label="シンプルな背景、明るい顔、目線の高さのカメラ配置のOK例">
+  <rect width="620" height="360" fill="#e8f5ff"/>
+  <rect x="74" y="42" width="472" height="276" rx="20" fill="#ffffff" stroke="#1f8a5b" stroke-width="8"/>
+  <rect x="110" y="78" width="400" height="204" rx="12" fill="#f7fbff"/>
+  <circle cx="310" cy="146" r="44" fill="#ffd9b3"/>
+  <rect x="246" y="202" width="128" height="62" rx="31" fill="#0b2341"/>
+  <circle cx="294" cy="145" r="6" fill="#0b2341"/>
+  <circle cx="326" cy="145" r="6" fill="#0b2341"/>
+  <path d="M294 166q16 14 32 0" fill="none" stroke="#0b2341" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="508" cy="72" r="24" fill="#ffe066"/>
+  <path d="M505 70l8 9 17-23" fill="none" stroke="#1f8a5b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

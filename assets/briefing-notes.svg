@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="460" viewBox="0 0 620 460" role="img" aria-label="オンライン説明会を見ながら会社情報をメモするイラスト">
+  <rect width="620" height="460" fill="#e8f5ff"/>
+  <rect x="64" y="56" width="320" height="214" rx="20" fill="#0b2341"/>
+  <rect x="92" y="90" width="264" height="128" rx="10" fill="#ffffff"/>
+  <circle cx="152" cy="140" r="28" fill="#4aa3df"/>
+  <rect x="196" y="120" width="116" height="18" rx="9" fill="#d7e7f2"/>
+  <rect x="196" y="158" width="132" height="18" rx="9" fill="#d7e7f2"/>
+  <rect x="42" y="284" width="364" height="34" rx="17" fill="#9db7ca"/>
+  <rect x="426" y="70" width="138" height="270" rx="12" fill="#ffffff" stroke="#4aa3df" stroke-width="6"/>
+  <path d="M454 118h78M454 166h86M454 214h64M454 262h74" stroke="#0b2341" stroke-width="8" stroke-linecap="round"/>
+  <path d="M510 326l54 54" stroke="#11345f" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="502" cy="316" r="18" fill="#ffe066"/>
+</svg>

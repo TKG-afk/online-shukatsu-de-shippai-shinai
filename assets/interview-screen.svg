@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="520" viewBox="0 0 620 520" role="img" aria-label="オンライン面接画面でカメラ目線で明るく話す学生のイラスト">
+  <rect width="620" height="520" fill="#ffffff"/>
+  <rect x="72" y="62" width="476" height="318" rx="24" fill="#0b2341"/>
+  <rect x="108" y="104" width="404" height="214" rx="14" fill="#e8f5ff"/>
+  <rect x="124" y="120" width="178" height="182" rx="12" fill="#ffffff"/>
+  <circle cx="213" cy="178" r="36" fill="#ffd9b3"/>
+  <rect x="160" y="232" width="106" height="52" rx="26" fill="#11345f"/>
+  <path d="M198 190q15 12 30 0" fill="none" stroke="#0b2341" stroke-width="6" stroke-linecap="round"/>
+  <rect x="326" y="124" width="154" height="28" rx="10" fill="#ffffff"/>
+  <rect x="326" y="180" width="134" height="22" rx="10" fill="#c8deef"/>
+  <rect x="326" y="224" width="158" height="22" rx="10" fill="#c8deef"/>
+  <rect x="204" y="402" width="212" height="34" rx="17" fill="#9db7ca"/>
+  <circle cx="242" cy="356" r="22" fill="#1f8a5b"/>
+  <circle cx="310" cy="356" r="22" fill="#ffe066"/>
+  <circle cx="378" cy="356" r="22" fill="#d93025"/>
+</svg>
